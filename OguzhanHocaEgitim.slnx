@@ -1,1 +1,3 @@
-<Solution />
+<Solution>
+  <Project Path="AsyncMultithreadParallelConsole.App/AsyncMultithreadParallelConsole.App.csproj" />
+</Solution>
