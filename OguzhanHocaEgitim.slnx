@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="AsyncMultithreadParallelConsole.App/AsyncMultithreadParallelConsole.App.csproj" />
+  <Project Path="ConcurrencyCollection/ConcurrencyCollection.csproj" />
   <Project Path="ConsoleMutexExampleApp1/ConsoleMutexExampleApp1.csproj" />
   <Project Path="ConsoleMutexExampleApp2/ConsoleMutexExampleApp2.csproj" />
 </Solution>
