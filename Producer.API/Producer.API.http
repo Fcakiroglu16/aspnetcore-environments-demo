@@ -1,0 +1,11 @@
+@Producer_API_HostAddress = https://localhost:7246
+
+GET {{Producer_API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+POST {{Producer_API_HostAddress}}/user-created/
+Accept: application/json
+
+###

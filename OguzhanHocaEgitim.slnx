@@ -1,6 +1,7 @@
 <Solution>
-  <Project Path="AsyncMultithreadParallelConsole.App/AsyncMultithreadParallelConsole.App.csproj" />
-  <Project Path="ConcurrencyCollection/ConcurrencyCollection.csproj" />
-  <Project Path="ConsoleMutexExampleApp1/ConsoleMutexExampleApp1.csproj" />
-  <Project Path="ConsoleMutexExampleApp2/ConsoleMutexExampleApp2.csproj" />
+  <Project Path="Consumer.WorkerService/Consumer.WorkerService.csproj" />
+  <Project Path="OguzhanHocaEgitim.AppHost2/OguzhanHocaEgitim.AppHost2.csproj" />
+  <Project Path="OguzhanHocaEgitim.ServiceDefaults2/OguzhanHocaEgitim.ServiceDefaults2.csproj" />
+  <Project Path="Producer.API/Producer.API.csproj" />
+  <Project Path="Shared.ServiceBus/Shared.ServiceBus.csproj" />
 </Solution>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net11.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <UserSecretsId>8c2959c4-d087-420e-a9a4-52369d178864</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Aspire.Hosting.AppHost" Version="17.0.1" />
+        <PackageReference Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
+        <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="17.0.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Consumer.WorkerService\Consumer.WorkerService.csproj" IsAspireProjectResource="true" />
+      <ProjectReference Include="..\Producer.API\Producer.API.csproj" IsAspireProjectResource="true" />
+    </ItemGroup>
+
+</Project>

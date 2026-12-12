@@ -1,0 +1,8 @@
+{
+  "appHost": {
+    "path": "OguzhanHocaEgitim.AppHost2.csproj"
+  },
+  "sdk": {
+    "version": "17.0.1"
+  }
+}
