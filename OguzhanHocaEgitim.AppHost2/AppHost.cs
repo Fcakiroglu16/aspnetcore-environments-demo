@@ -13,7 +13,7 @@ var rabbitMQ= builder.AddRabbitMQ("rabbitmq", userName, password).WithManagement
 
 
 producer.WithReference(rabbitMQ).WaitFor(rabbitMQ);
-consumer.WithReference(rabbitMQ).WaitFor(rabbitMQ).WaitFor(producer);
+consumer.WithReference(rabbitMQ).WaitFor(producer);
 
 
 await builder.Build().RunAsync();

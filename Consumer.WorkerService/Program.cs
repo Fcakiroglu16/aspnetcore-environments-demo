@@ -25,6 +25,12 @@ await channel.QueueDeclareAsync(queue: "consumer.user-created.queue",
                      autoDelete: false,
                      arguments: null);
 
+// // Idempotent: the producer may not have declared the exchange yet when the consumer starts.
+// await channel.ExchangeDeclareAsync(exchange: "producer.user-created.exchange",
+//                      type: ExchangeType.Fanout,
+//                      durable: true,
+//                      autoDelete: false);
+
 await channel.QueueBindAsync(queue: "consumer.user-created.queue",
                      exchange: "producer.user-created.exchange",
                      routingKey: string.Empty,
