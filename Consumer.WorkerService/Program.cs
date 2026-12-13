@@ -1,5 +1,7 @@
+using System.Threading.Channels;
 using Consumer.WorkerService;
 using RabbitMQ.Client;
+using Shared.ServiceBus;
 
 ThreadPool.GetMinThreads(out var minWorker, out var minIo);
 ThreadPool.GetMaxThreads(out var maxWorker, out var maxIo);
@@ -8,7 +10,16 @@ Console.WriteLine($"min={minWorker}/{minIo} max={maxWorker}/{maxIo} şu an={Thre
 var builder = Host.CreateApplicationBuilder(args);
 builder.AddRabbitMQClient("rabbitmq");
 builder.AddServiceDefaults();
-builder.Services.AddHostedService<UserCreatedEventConsumer>();
+builder.Services.AddHostedService<UserCreatedEventConsumerWithChannel>();
+
+
+builder.Services.AddSingleton(Channel.CreateUnbounded<UserCreatedEvent>(new UnboundedChannelOptions
+{
+    SingleReader = true, 
+    SingleWriter = true
+}));
+//channel
+
 
 var host = builder.Build();
 
