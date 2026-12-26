@@ -4,4 +4,5 @@
   <Project Path="OguzhanHocaEgitim.ServiceDefaults2/OguzhanHocaEgitim.ServiceDefaults2.csproj" />
   <Project Path="Producer.API/Producer.API.csproj" />
   <Project Path="Shared.ServiceBus/Shared.ServiceBus.csproj" />
+  <Project Path="TaskParallelLibraryExample/TaskParallelLibraryExample.csproj" />
 </Solution>
