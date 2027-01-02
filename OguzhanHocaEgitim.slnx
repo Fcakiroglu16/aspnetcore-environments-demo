@@ -1,8 +1,8 @@
 <Solution>
-  <Project Path="Consumer.WorkerService/Consumer.WorkerService.csproj" />
-  <Project Path="OguzhanHocaEgitim.AppHost2/OguzhanHocaEgitim.AppHost2.csproj" />
-  <Project Path="OguzhanHocaEgitim.ServiceDefaults2/OguzhanHocaEgitim.ServiceDefaults2.csproj" />
-  <Project Path="Producer.API/Producer.API.csproj" />
-  <Project Path="Shared.ServiceBus/Shared.ServiceBus.csproj" />
-  <Project Path="TaskParallelLibraryExample/TaskParallelLibraryExample.csproj" />
+  <Folder Name="/WorkerService/">
+    <Project Path="OguzhanHocaEgitim.AppHost3/OguzhanHocaEgitim.AppHost3.csproj" />
+    <Project Path="OguzhanHocaEgitim.ServiceDefaults3/OguzhanHocaEgitim.ServiceDefaults3.csproj" />
+    <Project Path="WorkerService1/WorkerService1.csproj" />
+    <Project Path="WorkerService2/WorkerService2.csproj" />
+  </Folder>
 </Solution>
